@@ -34,7 +34,7 @@ harnesses that prove a change actually made things better.
 <!-- OSS:START -->
 **3 merged** · **2 in review** across **5** projects
 
-<img src="https://github.com/pandas-dev.png?size=40" width="20" height="20" align="center" /> **[pandas-dev/pandas](https://github.com/pandas-dev/pandas)** ⭐ 50.7k
+<img src="https://github.com/pandas-dev.png?size=40" width="20" height="20" align="center" /> **[pandas-dev/pandas](https://github.com/pandas-dev/pandas)** ⭐ 50.8k
 
 - [REGR: show full float precision in assertion failure messages (GH#71509)](https://github.com/pandas-dev/pandas/pull/71989) · 🟣 merged
 
